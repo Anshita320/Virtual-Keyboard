@@ -1,0 +1,61 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height: 100vh;
+  background: black;         /*#f4f4f9;*/
+  margin: 0;
+}
+
+.container {
+  width: 600px;
+  text-align: center;
+  color: palevioletred;
+}
+
+h2 {
+  margin-bottom: 15px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  font-size: 18px;
+  margin-bottom: 20px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  text-align: center;
+  box-sizing: border-box;
+  color: black;
+  /*background-color: pink;*/
+}
+
+.keyboard {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);  /* 10 keys per row */
+  gap: 10px;
+  justify-content: center;
+}
+
+.key {
+  padding: 15px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  cursor: pointer;
+  transition: 0.2s;
+  text-align: center;
+}
+
+.key:hover {
+  background: #d1e7ff;
+  transform: scale(1.05);
+}
+
+.key.wide {
+  grid-column: span 2;  /* wide keys like Space and Backspace */
+}
